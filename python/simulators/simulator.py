@@ -325,6 +325,7 @@ class Simulator:
         numseq = len(seq)
         numpat = 0 
         ls = np.zeros(numseq, dtype=np.int32)
+        print("seq =", seq)
         for s in reversed(range(numseq)):
             pat = self.patterns[seq[s]]
             if pat.type == "pattern":

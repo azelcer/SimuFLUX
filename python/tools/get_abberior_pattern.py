@@ -87,6 +87,8 @@ def get_abberior_pattern(itr, seq):
             esth["par"] = ["patternpos", L, sigma_est_ph, probecenter]
         else:
             esth["function"] = "est_donutLSQ1_2D"
+            esth["function"] = "est_fit"
+            print("usando", esth["function"])
             esth["par"] = ["patternpos", L, 310, 0]
     elif dim == 2:
         if itr["Mode"]["pattern"] == "zline":

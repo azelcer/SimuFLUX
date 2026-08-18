@@ -19,6 +19,7 @@ from ..estimators import est_pinholeorbit
 from ..estimators import est_zline
 from ..estimators import est_qLSQiter1D
 from ..estimators import est_octahedron
+from ..estimators import est_fit
 
 class SimSequencefileAbberior(Simulator):
     def __init__(self, fluorophores = None, background = 0, background_estimated = 0, loadfile = None):

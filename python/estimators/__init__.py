@@ -10,3 +10,4 @@ from .est_octahedron import est_octahedron
 from .est_zline import est_zline
 from .est_pinholeorbit import est_pinholeorbit
 from .simple_recenter import simple_recenter
+from .est_fit import est_fit

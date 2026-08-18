@@ -1,5 +1,6 @@
 import numpy as np
 
+
 def est_donutLSQ1_2D(photonsi, patternpos, L, fwhm, background=0):
     maxrange = L
     photonsi = photonsi - background / len(photonsi)
